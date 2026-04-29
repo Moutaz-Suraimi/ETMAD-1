@@ -1,4 +1,5 @@
 import type { LucideIcon } from "lucide-react";
+import type { StaticImageData } from "next/image";
 import { Briefcase, Store, Wallet, Building, BookUser } from "lucide-react";
 import qiwaImg from "@/assets/service-qiwa.jpg";
 import commerceImg from "@/assets/service-commerce.jpg";
@@ -16,7 +17,7 @@ export interface MainService {
   title: string;
   description: string;
   icon: LucideIcon;
-  image: string;
+  image: StaticImageData;
   subServices: SubService[];
 }
 

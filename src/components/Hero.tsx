@@ -1,3 +1,4 @@
+"use client";
 import { motion, useReducedMotion } from "framer-motion";
 import logo from "@/assets/logo.jpg";
 import { services } from "@/data/services";
@@ -153,7 +154,7 @@ export function Hero() {
                           >
                             <div className="relative w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-2xl bg-white shadow-glow hover:shadow-[0_0_25px_var(--color-primary)] ring-2 ring-primary/20 flex items-center justify-center p-2 cursor-pointer transition-all duration-300 hover:scale-[1.15] active:scale-95">
                               <img
-                                src={s.image}
+                                src={s.image.src}
                                 alt={s.title}
                                 loading="lazy"
                                 className="w-full h-full object-contain pointer-events-none"
@@ -176,7 +177,7 @@ export function Hero() {
                 <div className="relative z-10 hover:scale-105 transition-transform duration-500 cursor-default">
                   <div className="absolute inset-0 bg-gradient-brand rounded-3xl blur-2xl opacity-50 pulse-anim" />
                   <img
-                    src={logo}
+                    src={logo.src}
                     alt="إعتماد للتعقيب والخدمات العامة"
                     className="relative w-36 h-36 sm:w-44 sm:h-44 lg:w-56 lg:h-56 rounded-3xl object-cover shadow-glow ring-4 ring-white/60"
                   />

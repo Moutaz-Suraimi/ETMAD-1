@@ -1,3 +1,4 @@
+"use client";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, X, Check, MessageCircle, ArrowUpLeft, Share2, Copy } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -113,7 +114,7 @@ export function ServiceOverlay({ service, onClose }: Props) {
                 <div className="mt-6 flex items-center gap-4">
                   <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden ring-2 ring-white/40 shadow-soft flex-shrink-0">
                     <img
-                      src={service.image}
+                      src={service.image.src}
                       alt={service.title}
                       className="w-full h-full object-cover"
                     />

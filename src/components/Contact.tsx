@@ -1,3 +1,4 @@
+"use client";
 import { motion } from "framer-motion";
 import { MessageCircle, Phone, Clock } from "lucide-react";
 import { WHATSAPP_URL } from "@/data/services";
@@ -45,7 +46,7 @@ export function Contact() {
 
         <footer className="mt-12 pt-8 border-t border-border/60 flex flex-col items-center justify-center gap-4 text-sm text-muted-foreground text-center">
           <div className="flex items-center justify-center gap-3">
-            <img src={logo} alt="إعتماد" className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg object-cover shadow-soft" />
+            <img src={logo.src} alt="إعتماد" className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg object-cover shadow-soft" />
             <span className="font-extrabold text-base sm:text-lg text-gradient-brand">
               إعتماد للتعقيب والخدمات العامة
             </span>

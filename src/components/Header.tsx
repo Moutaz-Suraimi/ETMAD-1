@@ -1,3 +1,4 @@
+"use client";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, MessageCircle } from "lucide-react";
@@ -43,7 +44,7 @@ export function Header() {
             onClick={() => setOpen(false)}
           >
             <img
-              src={logo}
+              src={logo.src}
               alt="إعتماد"
               className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl object-cover shadow-soft flex-shrink-0"
             />

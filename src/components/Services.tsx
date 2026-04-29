@@ -1,3 +1,4 @@
+"use client";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
@@ -52,7 +53,7 @@ export function Services() {
                     style={{ animationDelay: `${i * 0.4}s` }}
                   >
                     <img
-                      src={service.image}
+                      src={service.image.src}
                       alt={service.title}
                       loading="lazy"
                       className="max-h-28 sm:max-h-32 w-auto object-contain group-hover:scale-110 transition-transform duration-500"

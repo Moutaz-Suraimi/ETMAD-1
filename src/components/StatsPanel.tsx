@@ -1,3 +1,4 @@
+"use client";
 import { motion } from "framer-motion";
 import { TrendingUp, MessageCircle } from "lucide-react";
 import { services } from "@/data/services";

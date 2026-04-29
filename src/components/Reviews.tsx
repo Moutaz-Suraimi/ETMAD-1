@@ -1,3 +1,4 @@
+"use client";
 import { motion } from "framer-motion";
 import { Star, BadgeCheck, Quote } from "lucide-react";
 import { reviews } from "@/data/services";

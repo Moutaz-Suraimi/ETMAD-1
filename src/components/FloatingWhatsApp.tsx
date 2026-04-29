@@ -1,3 +1,4 @@
+"use client";
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/data/services";
 import { motion, useReducedMotion } from "framer-motion";

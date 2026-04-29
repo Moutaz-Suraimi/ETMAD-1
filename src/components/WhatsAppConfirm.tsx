@@ -1,3 +1,4 @@
+"use client";
 import { AnimatePresence, motion } from "framer-motion";
 import { MessageCircle, X, Copy, Check, AlertCircle } from "lucide-react";
 import { useEffect, useState } from "react";
