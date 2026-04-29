@@ -93,7 +93,7 @@ function ReviewCard({
       </div>
 
       <p className="text-foreground/90 leading-relaxed mb-6 text-sm sm:text-base">
-        "{text}"
+        &quot;{text}&quot;
       </p>
 
       <div className="flex items-center gap-3 pt-4 border-t border-border/60">
