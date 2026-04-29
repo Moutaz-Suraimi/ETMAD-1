@@ -1,11 +1,11 @@
 "use client";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 import logo from "@/assets/logo.jpg";
 import { services } from "@/data/services";
 import { ArrowDown, ShieldCheck, Zap, Award } from "lucide-react";
 
 export function Hero() {
-  const reduceMotion = useReducedMotion();
+
   return (
     <section
       id="home"
@@ -27,12 +27,12 @@ export function Hero() {
 
       {/* decorative blobs (static when reduced motion) */}
       <motion.div
-        animate={reduceMotion ? undefined : { scale: [1, 1.15, 1], opacity: [0.5, 0.8, 0.5] }}
+        animate={{ scale: [1, 1.15, 1], opacity: [0.5, 0.8, 0.5] }}
         transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         className="absolute top-1/4 -right-32 w-[28rem] h-[28rem] rounded-full bg-[var(--teal)]/25 blur-3xl"
       />
       <motion.div
-        animate={reduceMotion ? undefined : { scale: [1.1, 1, 1.1], opacity: [0.6, 0.9, 0.6] }}
+        animate={{ scale: [1.1, 1, 1.1], opacity: [0.6, 0.9, 0.6] }}
         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
         className="absolute bottom-1/4 -left-32 w-[28rem] h-[28rem] rounded-full bg-[var(--emerald)]/25 blur-3xl"
       />
@@ -126,15 +126,15 @@ export function Hero() {
               <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[420px] lg:h-[420px] flex items-center justify-center group hero-orbit-wrapper group-hover-pause">
                 {/* rotating ring */}
                 <div
-                  className={`absolute inset-0 rounded-full border-2 border-dashed border-primary/30 ${reduceMotion ? '' : 'animate-orbit'}`}
+                  className={`absolute inset-0 rounded-full border-2 border-dashed border-primary/30 animate-orbit`}
                 />
                 <div
-                  className={`absolute inset-6 rounded-full border-2 border-[var(--teal)]/20 ${reduceMotion ? '' : 'animate-counter-orbit'}`}
+                  className={`absolute inset-6 rounded-full border-2 border-[var(--teal)]/20 animate-counter-orbit`}
                 />
 
                 {/* orbiting service icons */}
                 <div
-                  className={`absolute inset-0 ${reduceMotion ? '' : 'animate-orbit'}`}
+                  className={`absolute inset-0 animate-orbit`}
                 >
                   {services.slice(0, 5).map((s, i) => {
                     const angle = (i / 5) * Math.PI * 2;
@@ -147,9 +147,9 @@ export function Hero() {
                         style={{ left: `${x}%`, top: `${y}%` }}
                         className="absolute -translate-x-1/2 -translate-y-1/2 group/item z-20"
                       >
-                        <div className={`${reduceMotion ? '' : 'animate-counter-orbit'}`}>
+                        <div className={`animate-counter-orbit`}>
                           <div
-                            className={`origin-center ${reduceMotion ? '' : 'animate-pulse-slow'}`}
+                            className={`origin-center animate-pulse-slow`}
                             style={{ animationDelay: `${i * 0.6}s` }}
                           >
                             <div className="relative w-14 h-14 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-2xl bg-white shadow-glow hover:shadow-[0_0_25px_var(--color-primary)] ring-2 ring-primary/20 flex items-center justify-center p-2 cursor-pointer transition-all duration-300 hover:scale-[1.15] active:scale-95">

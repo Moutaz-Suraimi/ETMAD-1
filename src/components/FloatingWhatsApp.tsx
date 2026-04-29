@@ -1,10 +1,10 @@
 "use client";
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP_URL } from "@/data/services";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
 
 export function FloatingWhatsApp() {
-  const reduceMotion = useReducedMotion();
+
 
   return (
     <motion.a
@@ -20,14 +20,12 @@ export function FloatingWhatsApp() {
       aria-label="تواصل عبر واتساب"
     >
       {/* single soft pulse ring */}
-      {!reduceMotion && (
-        <motion.span
-          aria-hidden
-          animate={{ scale: [1, 1.6], opacity: [0.35, 0] }}
-          transition={{ duration: 2.4, repeat: Infinity, ease: "easeOut" }}
-          className="absolute inset-0 rounded-full bg-[var(--whatsapp)]"
-        />
-      )}
+      <motion.span
+        aria-hidden
+        animate={{ scale: [1, 1.6], opacity: [0.35, 0] }}
+        transition={{ duration: 2.4, repeat: Infinity, ease: "easeOut" }}
+        className="absolute inset-0 rounded-full bg-[var(--whatsapp)]"
+      />
 
       {/* main button */}
       <div
